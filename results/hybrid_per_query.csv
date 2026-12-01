@@ -1,0 +1,25 @@
+query_id,type,query,relevant,system,hit,rr,first_rank_in_topk,top_ids,top_scores,best_relevant_full_rank
+q01,keyword,chlorophyll light reactions glucose,d01,hybrid_weighted,1,1.0,1.0,d01|d02|d23,1.000000|0.504804|0.354018,1
+q02,semantic,how do living cells turn food into usable energy,d02,hybrid_weighted,1,1.0,1.0,d02|d01|d23,0.946633|0.920543|0.806143,1
+q03,semantic,why do bacteria stop responding to medicine,d04,hybrid_weighted,1,1.0,1.0,d04|d01|d03,1.000000|0.431703|0.310712,1
+q04,keyword,qubit superposition entanglement,d29,hybrid_weighted,1,1.0,1.0,d29|d10|d23,0.500000|0.186527|0.181199,1
+q05,semantic,keeping a message private while sending it across the internet,d13,hybrid_weighted,1,1.0,1.0,d13|d28|d30,1.000000|0.456864|0.433119,1
+q06,multi_concept,solar and wind power feeding electricity into the grid,d06|d07,hybrid_weighted,1,1.0,1.0,d07|d06|d17,0.983608|0.754610|0.372745,1
+q07,keyword,Gutenberg movable type printing press,d20,hybrid_weighted,1,1.0,1.0,d20|d23|d26,1.000000|0.178307|0.129856,1
+q08,semantic,why are cities hotter than the countryside,d27,hybrid_weighted,1,1.0,1.0,d27|d28|d19,1.000000|0.409971|0.319662,1
+q09,semantic,how do insects help plants produce fruit,d31,hybrid_weighted,1,1.0,1.0,d31|d01|d23,1.000000|0.539191|0.341111,1
+q10,multi_concept,diet and sleep effects on brain health,d10|d11,hybrid_weighted,1,1.0,1.0,d10|d12|d11,1.000000|0.873649|0.680442,1
+q11,multi_concept,ocean acidification carbonate coral skeletons,d08|d09,hybrid_weighted,1,1.0,1.0,d08|d09|d22,1.000000|0.725711|0.306631,1
+q12,semantic,ancient engineers moving water to towns,d19,hybrid_weighted,1,1.0,1.0,d19|d07|d32,0.754826|0.692144|0.503430,1
+q01,keyword,chlorophyll light reactions glucose,d01,hybrid_rrf,1,1.0,1.0,d01|d02|d23,0.032787|0.032258|0.031010,1
+q02,semantic,how do living cells turn food into usable energy,d02,hybrid_rrf,1,1.0,1.0,d02|d23|d01,0.032018|0.032018|0.032002,1
+q03,semantic,why do bacteria stop responding to medicine,d04,hybrid_rrf,1,1.0,1.0,d04|d01|d03,0.032787|0.031054|0.016129,1
+q04,keyword,qubit superposition entanglement,d29,hybrid_rrf,1,1.0,1.0,d29|d10|d23,0.016393|0.016129|0.015873,1
+q05,semantic,keeping a message private while sending it across the internet,d13,hybrid_rrf,1,1.0,1.0,d13|d28|d30,0.032787|0.032002|0.032002,1
+q06,multi_concept,solar and wind power feeding electricity into the grid,d06|d07,hybrid_rrf,1,1.0,1.0,d06|d07|d27,0.032522|0.032522|0.031025,1
+q07,keyword,Gutenberg movable type printing press,d20,hybrid_rrf,1,1.0,1.0,d20|d23|d26,0.032787|0.031514|0.016129,1
+q08,semantic,why are cities hotter than the countryside,d27,hybrid_rrf,1,1.0,1.0,d27|d28|d19,0.032787|0.031746|0.030835,1
+q09,semantic,how do insects help plants produce fruit,d31,hybrid_rrf,1,1.0,1.0,d31|d01|d23,0.032787|0.032258|0.031010,1
+q10,multi_concept,diet and sleep effects on brain health,d10|d11,hybrid_rrf,1,1.0,1.0,d10|d12|d11,0.032787|0.032258|0.031498,1
+q11,multi_concept,ocean acidification carbonate coral skeletons,d08|d09,hybrid_rrf,1,1.0,1.0,d08|d09|d22,0.032787|0.032258|0.031498,1
+q12,semantic,ancient engineers moving water to towns,d19,hybrid_rrf,1,1.0,1.0,d19|d07|d32,0.032266|0.031319|0.031281,1

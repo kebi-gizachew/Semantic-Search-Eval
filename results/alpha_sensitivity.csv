@@ -1,0 +1,6 @@
+alpha,hit_rate_at_3,mrr_at_3,note
+0.0,0.8333333333333334,0.7777777777777778,"exploratory sensitivity check, not a tuned result"
+0.25,1.0,0.9166666666666666,"exploratory sensitivity check, not a tuned result"
+0.5,1.0,1.0,"exploratory sensitivity check, not a tuned result"
+0.75,1.0,1.0,"exploratory sensitivity check, not a tuned result"
+1.0,1.0,1.0,"exploratory sensitivity check, not a tuned result"

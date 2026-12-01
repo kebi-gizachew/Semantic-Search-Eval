@@ -1,0 +1,25 @@
+query_id,type,query,relevant,system,hit,rr,first_rank_in_topk,top_ids,top_scores,best_relevant_full_rank
+q01,keyword,chlorophyll light reactions glucose,d01,tfidf,1,1.0,1.0,d01|d02|d30,0.337517|0.123655|0.110714,1
+q02,semantic,how do living cells turn food into usable energy,d02,tfidf,0,0.0,,d23|d09|d01,0.151257|0.145148|0.142199,4
+q03,semantic,why do bacteria stop responding to medicine,d04,tfidf,1,1.0,1.0,d04|d01,0.196896|0.093508,1
+q04,keyword,qubit superposition entanglement,d29,tfidf,0,0.0,,,,29
+q05,semantic,keeping a message private while sending it across the internet,d13,tfidf,1,1.0,1.0,d13|d28|d30,0.183203|0.078745|0.069942,1
+q06,multi_concept,solar and wind power feeding electricity into the grid,d06|d07,tfidf,1,1.0,1.0,d07|d06|d27,0.355904|0.181233|0.059037,1
+q07,keyword,Gutenberg movable type printing press,d20,tfidf,1,1.0,1.0,d20|d23,0.550859|0.091335,1
+q08,semantic,why are cities hotter than the countryside,d27,tfidf,1,1.0,1.0,d27|d19|d28,0.189511|0.077720|0.068188,1
+q09,semantic,how do insects help plants produce fruit,d31,tfidf,1,1.0,1.0,d31|d01|d21,0.167826|0.080611|0.059136,1
+q10,multi_concept,diet and sleep effects on brain health,d10|d11,tfidf,1,1.0,1.0,d10|d12|d25,0.253448|0.189493|0.155687,1
+q11,multi_concept,ocean acidification carbonate coral skeletons,d08|d09,tfidf,1,1.0,1.0,d08|d09|d22,0.425062|0.232120|0.058395,1
+q12,semantic,ancient engineers moving water to towns,d19,tfidf,1,0.3333333333333333,3.0,d07|d01|d19,0.110030|0.058679|0.056077,3
+q01,keyword,chlorophyll light reactions glucose,d01,semantic,1,1.0,1.0,d01|d02|d06,0.660138|0.369592|0.298534,1
+q02,semantic,how do living cells turn food into usable energy,d02,semantic,1,1.0,1.0,d02|d01|d18,0.576406|0.516188|0.454995,1
+q03,semantic,why do bacteria stop responding to medicine,d04,semantic,1,1.0,1.0,d04|d03|d24,0.489864|0.280777|0.204658,1
+q04,keyword,qubit superposition entanglement,d29,semantic,1,1.0,1.0,d29|d10|d23,0.599524|0.116415|0.108204,1
+q05,semantic,keeping a message private while sending it across the internet,d13,semantic,1,1.0,1.0,d13|d30|d28,0.353251|0.127958|0.127714,1
+q06,multi_concept,solar and wind power feeding electricity into the grid,d06|d07,semantic,1,1.0,1.0,d06|d07|d01,0.561396|0.538243|0.305872,1
+q07,keyword,Gutenberg movable type printing press,d20,semantic,1,1.0,1.0,d20|d26|d29,0.723250|0.112365|0.111600,1
+q08,semantic,why are cities hotter than the countryside,d27,semantic,1,1.0,1.0,d27|d32|d28,0.634371|0.282983|0.263073,1
+q09,semantic,how do insects help plants produce fruit,d31,semantic,1,1.0,1.0,d31|d01|d02,0.600270|0.331379|0.204419,1
+q10,multi_concept,diet and sleep effects on brain health,d10|d11,semantic,1,1.0,1.0,d10|d12|d11,0.447109|0.446905|0.398550,1
+q11,multi_concept,ocean acidification carbonate coral skeletons,d08|d09,semantic,1,1.0,1.0,d08|d09|d01,0.693478|0.610606|0.251940,1
+q12,semantic,ancient engineers moving water to towns,d19,semantic,1,1.0,1.0,d19|d32|d18,0.550128|0.234335|0.155811,1

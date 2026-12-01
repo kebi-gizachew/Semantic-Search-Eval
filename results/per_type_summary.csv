@@ -1,0 +1,13 @@
+system,type,n_queries,hit_rate_at_3,mrr_at_3
+tfidf,keyword,3,0.6666666666666666,0.6666666666666666
+tfidf,semantic,6,0.8333333333333334,0.7222222222222222
+tfidf,multi_concept,3,1.0,1.0
+semantic,keyword,3,1.0,1.0
+semantic,semantic,6,1.0,1.0
+semantic,multi_concept,3,1.0,1.0
+hybrid_weighted,keyword,3,1.0,1.0
+hybrid_weighted,semantic,6,1.0,1.0
+hybrid_weighted,multi_concept,3,1.0,1.0
+hybrid_rrf,keyword,3,1.0,1.0
+hybrid_rrf,semantic,6,1.0,1.0
+hybrid_rrf,multi_concept,3,1.0,1.0

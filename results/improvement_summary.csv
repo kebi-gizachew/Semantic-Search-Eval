@@ -1,0 +1,5 @@
+system,n_queries,hit_rate_at_3,mrr_at_3,delta_hit_rate_at_3_vs_tfidf,delta_mrr_at_3_vs_tfidf
+tfidf,12,0.8333333333333334,0.7777777777777778,0.0,0.0
+semantic,12,1.0,1.0,0.1667,0.2222
+hybrid_weighted,12,1.0,1.0,0.1667,0.2222
+hybrid_rrf,12,1.0,1.0,0.1667,0.2222

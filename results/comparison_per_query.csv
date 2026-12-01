@@ -1,0 +1,13 @@
+query_id,type,query,relevant,tfidf_hit,tfidf_rr,tfidf_top3,tfidf_best_relevant_rank,semantic_hit,semantic_rr,semantic_top3,semantic_best_relevant_rank,hybrid_weighted_hit,hybrid_weighted_rr,hybrid_weighted_top3,hybrid_weighted_best_relevant_rank,hybrid_rrf_hit,hybrid_rrf_rr,hybrid_rrf_top3,hybrid_rrf_best_relevant_rank
+q01,keyword,chlorophyll light reactions glucose,d01,1,1.0,d01|d02|d30,1,1,1.0,d01|d02|d06,1,1,1.0,d01|d02|d23,1,1,1.0,d01|d02|d23,1
+q02,semantic,how do living cells turn food into usable energy,d02,0,0.0,d23|d09|d01,4,1,1.0,d02|d01|d18,1,1,1.0,d02|d01|d23,1,1,1.0,d02|d23|d01,1
+q03,semantic,why do bacteria stop responding to medicine,d04,1,1.0,d04|d01,1,1,1.0,d04|d03|d24,1,1,1.0,d04|d01|d03,1,1,1.0,d04|d01|d03,1
+q04,keyword,qubit superposition entanglement,d29,0,0.0,,29,1,1.0,d29|d10|d23,1,1,1.0,d29|d10|d23,1,1,1.0,d29|d10|d23,1
+q05,semantic,keeping a message private while sending it across the internet,d13,1,1.0,d13|d28|d30,1,1,1.0,d13|d30|d28,1,1,1.0,d13|d28|d30,1,1,1.0,d13|d28|d30,1
+q06,multi_concept,solar and wind power feeding electricity into the grid,d06|d07,1,1.0,d07|d06|d27,1,1,1.0,d06|d07|d01,1,1,1.0,d07|d06|d17,1,1,1.0,d06|d07|d27,1
+q07,keyword,Gutenberg movable type printing press,d20,1,1.0,d20|d23,1,1,1.0,d20|d26|d29,1,1,1.0,d20|d23|d26,1,1,1.0,d20|d23|d26,1
+q08,semantic,why are cities hotter than the countryside,d27,1,1.0,d27|d19|d28,1,1,1.0,d27|d32|d28,1,1,1.0,d27|d28|d19,1,1,1.0,d27|d28|d19,1
+q09,semantic,how do insects help plants produce fruit,d31,1,1.0,d31|d01|d21,1,1,1.0,d31|d01|d02,1,1,1.0,d31|d01|d23,1,1,1.0,d31|d01|d23,1
+q10,multi_concept,diet and sleep effects on brain health,d10|d11,1,1.0,d10|d12|d25,1,1,1.0,d10|d12|d11,1,1,1.0,d10|d12|d11,1,1,1.0,d10|d12|d11,1
+q11,multi_concept,ocean acidification carbonate coral skeletons,d08|d09,1,1.0,d08|d09|d22,1,1,1.0,d08|d09|d01,1,1,1.0,d08|d09|d22,1,1,1.0,d08|d09|d22,1
+q12,semantic,ancient engineers moving water to towns,d19,1,0.3333,d07|d01|d19,3,1,1.0,d19|d32|d18,1,1,1.0,d19|d07|d32,1,1,1.0,d19|d07|d32,1

@@ -1,0 +1,128 @@
+{
+  "k": 3,
+  "alpha": 0.5,
+  "rrf_c": 60,
+  "dataset": {
+    "n_documents": 32,
+    "n_queries": 12,
+    "query_types": {
+      "keyword": 3,
+      "multi_concept": 3,
+      "semantic": 6
+    },
+    "mean_relevant_per_query": 1.25
+  },
+  "metrics": [
+    {
+      "system": "tfidf",
+      "n_queries": 12,
+      "hit_rate_at_3": 0.8333,
+      "mrr_at_3": 0.7778
+    },
+    {
+      "system": "semantic",
+      "n_queries": 12,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "system": "hybrid_weighted",
+      "n_queries": 12,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "system": "hybrid_rrf",
+      "n_queries": 12,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    }
+  ],
+  "metrics_by_type": [
+    {
+      "system": "tfidf",
+      "type": "keyword",
+      "n_queries": 3,
+      "hit_rate_at_3": 0.6667,
+      "mrr_at_3": 0.6667
+    },
+    {
+      "system": "tfidf",
+      "type": "semantic",
+      "n_queries": 6,
+      "hit_rate_at_3": 0.8333,
+      "mrr_at_3": 0.7222
+    },
+    {
+      "system": "tfidf",
+      "type": "multi_concept",
+      "n_queries": 3,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "system": "semantic",
+      "type": "keyword",
+      "n_queries": 3,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "system": "semantic",
+      "type": "semantic",
+      "n_queries": 6,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "system": "semantic",
+      "type": "multi_concept",
+      "n_queries": 3,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "system": "hybrid_weighted",
+      "type": "keyword",
+      "n_queries": 3,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "system": "hybrid_weighted",
+      "type": "semantic",
+      "n_queries": 6,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "system": "hybrid_weighted",
+      "type": "multi_concept",
+      "n_queries": 3,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "system": "hybrid_rrf",
+      "type": "keyword",
+      "n_queries": 3,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "system": "hybrid_rrf",
+      "type": "semantic",
+      "n_queries": 6,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    {
+      "system": "hybrid_rrf",
+      "type": "multi_concept",
+      "n_queries": 3,
+      "hit_rate_at_3": 1.0,
+      "mrr_at_3": 1.0
+    }
+  ],
+  "note": "Aggregate metrics are computed identically for all systems. The alpha sweep in alpha_sensitivity.csv is exploratory."
+}

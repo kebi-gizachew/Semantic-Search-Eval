@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d01",
+    "title": "Photosynthesis",
+    "text": "Photosynthesis is the process by which green plants, algae and some bacteria convert light energy into chemical energy. Chlorophyll inside chloroplasts absorbs sunlight, and the light reactions split water molecules and release oxygen as a by-product. The energy carriers produced then drive the Calvin cycle, which fixes carbon dioxide into glucose. Most of the oxygen in the atmosphere comes from this process."
+  },
+  {
+    "id": "d02",
+    "title": "Cellular respiration",
+    "text": "Cellular respiration is the set of metabolic reactions that release energy stored in glucose and capture it as ATP, the molecule cells use to power their work. When oxygen is available, mitochondria run aerobic respiration through glycolysis, the citric acid cycle and the electron transport chain. Without oxygen, cells fall back on fermentation, which yields far less ATP."
+  },
+  {
+    "id": "d03",
+    "title": "How vaccines work",
+    "text": "Vaccines train the immune system to recognise a pathogen without causing the disease. They present a weakened, inactivated or partial version of the pathogen together with adjuvants that strengthen the response. Memory B and T cells formed during this encounter let the body react quickly if the real pathogen appears later. Wide coverage also protects people who cannot be immunised."
+  },
+  {
+    "id": "d04",
+    "title": "Antibiotic resistance",
+    "text": "Antibiotic resistance occurs when bacteria evolve mechanisms that let them survive drugs that once killed them. Random mutations and horizontal gene transfer let a resistant strain spread quickly, especially where antibiotics are overused in medicine and agriculture. Resistance is a property of the bacterial population rather than of the patient's body. Stewardship programmes and combination therapy aim to slow the process."
+  },
+  {
+    "id": "d05",
+    "title": "Black holes",
+    "text": "A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape its event horizon. They form when massive stars collapse at the end of their lives. Astronomers detect them through the hot accretion discs around them and through gravitational waves emitted when black holes merge. Supermassive black holes at galaxy centres grew over billions of years."
+  },
+  {
+    "id": "d06",
+    "title": "Solar photovoltaic panels",
+    "text": "Photovoltaic panels convert sunlight directly into electricity using semiconductor cells, usually made of silicon. When photons strike a cell they free electrons and create a voltage across the junction. Output falls on cloudy days and stops at night, so panels are paired with inverters and either a grid connection or batteries. Commercial modules typically reach efficiencies of 18 to 22 percent."
+  },
+  {
+    "id": "d07",
+    "title": "Wind turbines",
+    "text": "Wind turbines capture kinetic energy from moving air and convert it into electricity. The wind turns the rotor blades, which drive a shaft connected to a generator inside the nacelle. Power output grows with the cube of wind speed, so siting matters enormously. Turbines are grouped into wind farms, onshore or offshore, where winds are stronger and steadier."
+  },
+  {
+    "id": "d08",
+    "title": "Ocean acidification",
+    "text": "Ocean acidification is the ongoing decrease in seawater pH caused by absorption of carbon dioxide from the atmosphere. Dissolved carbon dioxide forms carbonic acid, which releases hydrogen ions and reduces the availability of carbonate. Many marine organisms, including corals and shellfish, need carbonate to build shells and skeletons. More acidic water makes this calcification energetically expensive."
+  },
+  {
+    "id": "d09",
+    "title": "Coral reefs",
+    "text": "Coral reefs are built by colonies of tiny animals that secrete calcium carbonate skeletons. Reef-building corals live in symbiosis with photosynthetic algae called zooxanthellae, which supply most of their food and give them their colour. When the water becomes too warm, corals expel the algae and turn white, a condition called bleaching. Repeated bleaching can kill reefs that shelter a quarter of marine species."
+  },
+  {
+    "id": "d10",
+    "title": "Sleep and memory consolidation",
+    "text": "Sleep plays an active role in consolidating memory. During slow-wave sleep the hippocampus replays patterns recorded during the day, and these are gradually transferred to the neocortex for long-term storage. Rapid eye movement sleep is associated with emotional processing and creative problem solving. Chronic sleep loss impairs attention, learning and mood."
+  },
+  {
+    "id": "d11",
+    "title": "The Mediterranean diet",
+    "text": "The Mediterranean diet emphasises vegetables, legumes, whole grains, olive oil, nuts and fish, with limited red meat and processed food. It is rich in unsaturated fats, fibre and polyphenols and low in refined sugar. Large observational studies link the pattern to lower rates of cardiovascular disease and cognitive decline. It describes a style of eating rather than a strict calorie plan."
+  },
+  {
+    "id": "d12",
+    "title": "Coffee and caffeine",
+    "text": "Caffeine is a stimulant that blocks adenosine receptors in the brain, reducing the sensation of tiredness. A typical cup of coffee contains 80 to 120 milligrams, and the effect peaks within an hour. Regular consumption produces tolerance, so the same dose feels weaker over time. Late-day intake can delay sleep onset and reduce sleep quality."
+  },
+  {
+    "id": "d13",
+    "title": "Encryption on the internet",
+    "text": "Encryption scrambles a message so that only someone holding the right key can read it. Symmetric ciphers such as AES use one shared key, while public-key systems such as RSA or elliptic curves use a pair of keys so that strangers can exchange secrets safely. Modern internet traffic uses hybrid schemes: public-key methods establish a session key and fast symmetric ciphers protect the data."
+  },
+  {
+    "id": "d14",
+    "title": "Password managers and multi-factor authentication",
+    "text": "Password managers store credentials in an encrypted vault unlocked by a single master passphrase. They generate long random passwords, which defeats guessing and credential-stuffing attacks, and they discourage reuse across sites. Multi-factor authentication adds a second proof of identity such as a hardware token or a one-time code. Together these measures make account takeover much harder."
+  },
+  {
+    "id": "d15",
+    "title": "Overfitting in machine learning",
+    "text": "Overfitting happens when a machine learning model learns noise and quirks of its training data instead of patterns that generalise. Such a model scores well on training examples and poorly on unseen data. Regularisation, more data, simpler models and cross-validation are the standard defences. Monitoring a held-out validation set is essential for detecting the problem."
+  },
+  {
+    "id": "d16",
+    "title": "Transformer networks",
+    "text": "Transformer networks process sequences using self-attention, which lets every position weigh every other position directly. Because attention is parallelisable, transformers train far faster on modern hardware than recurrent networks. Positional encodings supply the word order information that attention alone ignores. Large language models are stacks of transformer blocks pretrained on huge text corpora."
+  },
+  {
+    "id": "d17",
+    "title": "Lithium-ion batteries in electric vehicles",
+    "text": "Lithium-ion batteries power most electric vehicles because they store a lot of energy per kilogram and tolerate many charge cycles. Cathodes use combinations of nickel, manganese, cobalt or iron phosphate, while graphite anodes hold lithium ions during charging. Fast charging and cold weather both reduce range. Recycling and alternative chemistries aim to cut reliance on scarce metals."
+  },
+  {
+    "id": "d18",
+    "title": "Hydrogen fuel cells",
+    "text": "A hydrogen fuel cell generates electricity by combining hydrogen with oxygen, emitting only water vapour. Inside the cell a polymer membrane lets protons pass while forcing electrons through an external circuit. Fuel cells refuel quickly and suit heavy vehicles, but most hydrogen today is made from fossil gas, and storage and distribution remain costly."
+  },
+  {
+    "id": "d19",
+    "title": "Roman aqueducts",
+    "text": "Roman aqueducts were gravity-fed channels that carried water from springs in the hills to cities. Surveyors maintained a very gentle, carefully graded slope over many kilometres, sometimes on arched bridges across valleys. Settling tanks removed sediment, and covered channels limited evaporation and contamination. Some aqueducts supplied public fountains, baths and latrines for centuries."
+  },
+  {
+    "id": "d20",
+    "title": "Gutenberg and the printing press",
+    "text": "Gutenberg's printing press, developed around 1450, combined movable metal type, oil-based ink and a screw press adapted from wine making. Each character could be reused and rearranged, making copies far cheaper than hand-copied manuscripts. Within decades presses spread across Europe and book production exploded. The technology is often credited with accelerating literacy and scientific communication."
+  },
+  {
+    "id": "d21",
+    "title": "Earthquakes and plate tectonics",
+    "text": "Earthquakes occur when stress accumulated along a fault in the Earth's crust is suddenly released. Rock slips and sends seismic waves that shake the surface and can trigger landslides or tsunamis. Most large earthquakes happen at plate boundaries, where tectonic plates collide, separate or slide past each other. Seismometers record the waves and help estimate magnitude and location."
+  },
+  {
+    "id": "d22",
+    "title": "Volcanoes",
+    "text": "Volcanoes form where molten rock, or magma, reaches the surface. This happens at subduction zones, mid-ocean ridges and hot spots fed by deep mantle plumes. Eruptions range from gentle lava flows to explosive blasts of ash and gas that disrupt air travel and climate. Monitoring seismicity, ground deformation and gas emissions helps forecast activity."
+  },
+  {
+    "id": "d23",
+    "title": "Insulin and diabetes",
+    "text": "Insulin is a hormone produced by beta cells in the pancreas that lets cells take up glucose from the blood. In type 1 diabetes the immune system destroys those cells, so patients need injected insulin. In type 2 diabetes cells become resistant to insulin and production eventually falters; diet, exercise and medication are the first treatments. Continuous glucose monitors help patients keep levels stable."
+  },
+  {
+    "id": "d24",
+    "title": "CRISPR gene editing",
+    "text": "CRISPR-Cas9 is a gene-editing tool adapted from a bacterial immune system. A guide RNA directs the Cas9 enzyme to a matching DNA sequence, where it cuts both strands. The cell's repair machinery then either disables the gene or inserts a new sequence supplied as a template. The technique is fast and cheap, but off-target edits and ethical questions remain."
+  },
+  {
+    "id": "d25",
+    "title": "Microplastics",
+    "text": "Microplastics are plastic fragments smaller than five millimetres, either manufactured as pellets and fibres or broken down from larger litter. They are found in oceans, soil, rain and even human blood. Their effects on ecosystems and health are still being established, and standardised measurement methods are lacking. Reducing single-use plastic and improving waste capture are the main responses."
+  },
+  {
+    "id": "d26",
+    "title": "Recycling and the circular economy",
+    "text": "Recycling recovers materials such as paper, glass, aluminium and some plastics so they can be made into new products. Its benefits depend on collection quality, because contamination can ruin whole batches. A circular economy goes further, designing products so materials are reused and repaired rather than discarded. Energy savings are largest for aluminium and steel."
+  },
+  {
+    "id": "d27",
+    "title": "Urban heat islands",
+    "text": "An urban heat island is the tendency of cities to be warmer than the surrounding countryside. Dark roofs, asphalt and concrete absorb solar radiation, while the loss of vegetation removes shade and evaporative cooling. Waste heat from vehicles and air conditioning adds to the effect. Street trees, green roofs and reflective surfaces are common mitigations."
+  },
+  {
+    "id": "d28",
+    "title": "Public transport and cycling infrastructure",
+    "text": "Efficient public transport and protected bicycle lanes reduce congestion, emissions and road injuries. Buses and trains move far more people per unit of road space than private cars, and dedicated lanes make them reliable. Safe cycling infrastructure encourages people who would never ride in mixed traffic. Cities that combine transit with walking and cycling networks cut car dependence."
+  },
+  {
+    "id": "d29",
+    "title": "Quantum computing",
+    "text": "Quantum computers store information in qubits, which can occupy superpositions of zero and one and become entangled with each other. Exploiting these properties lets certain algorithms solve problems that are intractable classically, such as factoring large numbers. Qubits are extremely fragile and must be isolated and error-corrected. Practical large-scale machines remain a research goal."
+  },
+  {
+    "id": "d30",
+    "title": "Fibre optic networks",
+    "text": "Fibre optic cables carry data as pulses of light through thin strands of glass. Total internal reflection keeps the light inside the core, and attenuation is far lower than in copper, allowing long spans without repeaters. Dense wavelength division multiplexing sends many channels at once over a single fibre. Undersea cables form the backbone of international internet traffic."
+  },
+  {
+    "id": "d31",
+    "title": "Bees and pollination",
+    "text": "Bees are the most important group of pollinating insects. As they collect nectar and pollen they transfer grains between flowers, allowing fertilisation and the production of fruit and seed. Many crops, including almonds, apples and coffee, depend heavily on insect pollination. Pesticide exposure, disease and habitat loss have reduced both wild and managed colonies."
+  },
+  {
+    "id": "d32",
+    "title": "Soil erosion",
+    "text": "Soil erosion is the removal of topsoil by wind or water, often accelerated by clearing vegetation and intensive tillage. Lost topsoil carries nutrients away and reduces the land's capacity to grow crops, while sediment can clog rivers and reservoirs. Contour ploughing, cover crops and terracing slow runoff and keep soil in place. It takes centuries to rebuild a few centimetres of soil."
+  }
+]
