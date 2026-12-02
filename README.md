@@ -30,7 +30,6 @@ Do not regenerate these files; they are the assignment corpus.
 ├── main.py                experiment runner
 ├── tests/                 metric, dataset, and ranking tests
 ├── results/               CSVs, figures, failure evidence
-├── reports/               academic report and presentation notes
 └── notebooks/             original environment smoke-test notebook
 ```
 
